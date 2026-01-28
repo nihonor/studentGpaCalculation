@@ -8,7 +8,7 @@ import java.util.List;
 
 @AllArgsConstructor
 public class StudentService {
-    private StudentRepository studentRepository;
+    private final StudentRepository studentRepository;
     public List<Student> getAll(){
         return studentRepository.findAll();
     }
